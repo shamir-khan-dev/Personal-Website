@@ -760,3 +760,15 @@ body {
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Resume picker */
+.resume-picker { background: var(--bg-surface); border: 1px solid var(--border); border-radius: 12px; padding: 14px; display: flex; flex-direction: column; gap: 14px; }
+.resume-tabs { display: flex; flex-wrap: wrap; gap: 6px; background: var(--bg); border: 1px solid var(--border); border-radius: 9px; padding: 4px; width: fit-content; max-width: 100%; }
+.resume-tab { background: transparent; border: 0; color: var(--text-muted); font: 600 0.84rem var(--font-main); padding: 7px 14px; border-radius: 6px; cursor: pointer; }
+.resume-tab:hover { color: var(--text); }
+.resume-tab.active { background: var(--accent); color: #ffffff; }
+.resume-panel { display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap; padding: 2px 4px 4px; }
+.resume-panel-text { flex: 1; min-width: 240px; }
+.resume-panel-text h3 { font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; }
+.resume-panel-text p { font-size: 0.88rem; color: var(--text-muted); margin-top: 4px; line-height: 1.5; }

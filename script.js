@@ -49,3 +49,29 @@
     });
   });
 })();
+
+
+// Resume track picker
+(function() {
+  var tabs = document.querySelectorAll('.resume-tab');
+  if (!tabs.length) return;
+  var R = {
+    fde: ['Forward Deployed Engineer (FDE)', 'Customer facing AI engineering: Claude Messages API, MCP servers, 40 case LLM evals, and human in the loop workflows.', 'shamir_khan_fde_resume.pdf', 'Shamir_Khan_FDE_Resume.pdf'],
+    master: ['General Software Engineer', 'Broadest overview: client AI delivery, Relay, CloudGuard microservices, and LedgerMesh.', 'shamir_khan_master_swe_intern_resume.pdf', 'Shamir_Khan_Master_SWE_Resume.pdf'],
+    fullstack: ['Full Stack and Frontend', 'Next.js, React, TypeScript, Tailwind CSS, Payload CMS, and FastAPI backends.', 'shamir_khan_fullstack_swe_resume.pdf', 'Shamir_Khan_FullStack_Resume.pdf'],
+    backend: ['Backend, Systems and C++', 'Distributed systems, C++17 telemetry, Apache Kafka, Redis, DAG schedulers, and Linux.', 'shamir_khan_backend_systems_resume.pdf', 'Shamir_Khan_Backend_Systems_Resume.pdf'],
+    javapython: ['Java and Python SWE', 'Java 21 Virtual Threads (VortexFlow), Spring Boot, Python asyncio, and double entry ledgers.', 'shamir_khan_java_python_swe_resume.pdf', 'Shamir_Khan_Java_Python_Resume.pdf']
+  };
+  tabs.forEach(function(t) {
+    t.addEventListener('click', function() {
+      var r = R[t.getAttribute('data-key')];
+      tabs.forEach(function(x) { x.classList.remove('active'); });
+      t.classList.add('active');
+      document.getElementById('resume-title').textContent = r[0];
+      document.getElementById('resume-desc').textContent = r[1];
+      var v = document.getElementById('resume-view'), d = document.getElementById('resume-dl');
+      v.href = d.href = 'assets/resumes/' + r[2];
+      d.setAttribute('download', r[3]);
+    });
+  });
+})();

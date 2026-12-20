@@ -141,71 +141,24 @@
                 <span class="section-note">1 Page, ATS Verified PDFs</span>
             </div>
 
-            <div class="resumes-grid">
-                <article class="resume-card resume-card-featured">
-                    <div class="resume-card-top">
-                        <span class="resume-track-badge">FDE &amp; Applied AI</span>
-                        <span class="resume-page-tag">1 Page PDF</span>
+            <div class="resume-picker" id="resume-picker">
+                <div class="resume-tabs" role="tablist" aria-label="Choose resume track">
+                    <button type="button" role="tab" class="resume-tab active" data-key="fde">FDE</button>
+                    <button type="button" role="tab" class="resume-tab" data-key="master">General</button>
+                    <button type="button" role="tab" class="resume-tab" data-key="fullstack">Full Stack</button>
+                    <button type="button" role="tab" class="resume-tab" data-key="backend">Backend</button>
+                    <button type="button" role="tab" class="resume-tab" data-key="javapython">Java and Python</button>
+                </div>
+                <div class="resume-panel">
+                    <div class="resume-panel-text">
+                        <h3 id="resume-title">Forward Deployed Engineer (FDE)</h3>
+                        <p id="resume-desc">Customer facing AI engineering: Claude Messages API, MCP servers, 40 case LLM evals, and human in the loop workflows.</p>
                     </div>
-                    <h3 class="resume-card-title">Forward Deployed Engineer (FDE)</h3>
-                    <p class="resume-card-desc">Tailored for customer facing AI engineering, Claude Messages API, MCP servers, 40 case LLM evals, and human in the loop workflows.</p>
                     <div class="resume-card-actions">
-                        <a href="assets/resumes/shamir_khan_fde_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
-                        <a href="assets/resumes/shamir_khan_fde_resume.pdf" download="Shamir_Khan_FDE_Resume.pdf" class="btn-secondary resume-btn">Download</a>
+                        <a id="resume-view" href="assets/resumes/shamir_khan_fde_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
+                        <a id="resume-dl" href="assets/resumes/shamir_khan_fde_resume.pdf" download="Shamir_Khan_FDE_Resume.pdf" class="btn-secondary resume-btn">Download</a>
                     </div>
-                </article>
-
-                <article class="resume-card">
-                    <div class="resume-card-top">
-                        <span class="resume-track-badge">Default Flagship</span>
-                        <span class="resume-page-tag">1 Page PDF</span>
-                    </div>
-                    <h3 class="resume-card-title">General Software Engineer</h3>
-                    <p class="resume-card-desc">Broadest overview across client AI delivery (Go Fig Bookz), Relay MCP workbench, CloudGuard microservices, and LedgerMesh.</p>
-                    <div class="resume-card-actions">
-                        <a href="assets/resumes/shamir_khan_master_swe_intern_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
-                        <a href="assets/resumes/shamir_khan_master_swe_intern_resume.pdf" download="Shamir_Khan_Master_SWE_Resume.pdf" class="btn-secondary resume-btn">Download</a>
-                    </div>
-                </article>
-
-                <article class="resume-card">
-                    <div class="resume-card-top">
-                        <span class="resume-track-badge">Product &amp; Web</span>
-                        <span class="resume-page-tag">1 Page PDF</span>
-                    </div>
-                    <h3 class="resume-card-title">Full Stack &amp; Frontend</h3>
-                    <p class="resume-card-desc">Focused on Next.js, React, TypeScript, Tailwind CSS, Progressive Web Apps (InstantService), Payload CMS, and FastAPI backends.</p>
-                    <div class="resume-card-actions">
-                        <a href="assets/resumes/shamir_khan_fullstack_swe_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
-                        <a href="assets/resumes/shamir_khan_fullstack_swe_resume.pdf" download="Shamir_Khan_FullStack_Resume.pdf" class="btn-secondary resume-btn">Download</a>
-                    </div>
-                </article>
-
-                <article class="resume-card">
-                    <div class="resume-card-top">
-                        <span class="resume-track-badge">Infra &amp; Embedded</span>
-                        <span class="resume-page-tag">1 Page PDF</span>
-                    </div>
-                    <h3 class="resume-card-title">Backend, Systems &amp; C++</h3>
-                    <p class="resume-card-desc">Built for infrastructure, distributed systems, C++17 OS telemetry, Apache Kafka, Redis Streams, DAG schedulers, and Linux/POSIX.</p>
-                    <div class="resume-card-actions">
-                        <a href="assets/resumes/shamir_khan_backend_systems_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
-                        <a href="assets/resumes/shamir_khan_backend_systems_resume.pdf" download="Shamir_Khan_Backend_Systems_Resume.pdf" class="btn-secondary resume-btn">Download</a>
-                    </div>
-                </article>
-
-                <article class="resume-card">
-                    <div class="resume-card-top">
-                        <span class="resume-track-badge">Enterprise &amp; FinTech</span>
-                        <span class="resume-page-tag">1 Page PDF</span>
-                    </div>
-                    <h3 class="resume-card-title">Java &amp; Python SWE</h3>
-                    <p class="resume-card-desc">Targets Big Tech and fintech teams with Java 21 Virtual Threads (VortexFlow), Spring Boot, Python asyncio, and double entry ledgers.</p>
-                    <div class="resume-card-actions">
-                        <a href="assets/resumes/shamir_khan_java_python_swe_resume.pdf" target="_blank" rel="noopener noreferrer" class="btn-primary resume-btn">View PDF ↗</a>
-                        <a href="assets/resumes/shamir_khan_java_python_swe_resume.pdf" download="Shamir_Khan_Java_Python_Resume.pdf" class="btn-secondary resume-btn">Download</a>
-                    </div>
-                </article>
+                </div>
             </div>
         </section>
 
@@ -254,7 +207,7 @@
             </div>
 
             <div class="project-filters" role="group" aria-label="Filter projects by track">
-                <button type="button" class="filter-btn active" data-filter="all">All (9)</button>
+                <button type="button" class="filter-btn active" data-filter="all">All (10)</button>
                 <button type="button" class="filter-btn" data-filter="ai">Applied AI &amp; FDE</button>
                 <button type="button" class="filter-btn" data-filter="backend">Backend &amp; Systems</button>
                 <button type="button" class="filter-btn" data-filter="fullstack">Full Stack &amp; Web</button>
@@ -265,13 +218,16 @@
                 <!-- Project 1: Relay (FDE Flagship) -->
                 <article class="project-card" data-category="ai backend fullstack">
                     <div class="project-media">
-                        <img src="assets/relay_preview.png" alt="Relay Freight Rate Confirmation and MCP Workbench" loading="lazy">
+                        <video class="project-preview-video" autoplay loop muted playsinline poster="assets/relay_preview.png">
+                            <source src="assets/relay_demo.mp4" type="video/mp4">
+                        </video>
                     </div>
                     <div class="project-content">
                         <div class="project-header">
                             <h3 class="project-name">Relay : Autonomous Freight Rate Confirmation &amp; MCP Workbench</h3>
                             <div class="project-links">
                                 <a href="https://relay-ratecon-web.onrender.com" target="_blank" rel="noopener noreferrer" class="project-link">Live Site ↗</a>
+                                <a href="assets/relay_demo.mp4" target="_blank" rel="noopener noreferrer" class="project-link watch-link">Watch Demo ▶</a>
                                 <a href="https://github.com/shamir-khan-dev/relay-ratecon" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
                             </div>
                         </div>
@@ -289,6 +245,37 @@
                             <span>MCP</span>
                             <span>Pytest</span>
                             <span>Docker</span>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- VortexFlow -->
+                <article class="project-card" data-category="backend ai">
+                    <div class="project-media">
+                        <video class="project-preview-video" autoplay loop muted playsinline poster="assets/vortexflow_preview.png">
+                            <source src="assets/vortexflow_demo.mp4" type="video/mp4">
+                        </video>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-header">
+                            <h3 class="project-name">VortexFlow : Distributed Event Stream and Real Time Fraud Engine</h3>
+                            <div class="project-links">
+                                <a href="assets/vortexflow_demo.mp4" target="_blank" rel="noopener noreferrer" class="project-link watch-link">Watch Demo ▶</a>
+                                <a href="https://github.com/shamir-khan-dev/Vortex-Flow" target="_blank" rel="noopener noreferrer" class="project-link">GitHub ↗</a>
+                            </div>
+                        </div>
+                        <ul class="project-bullets">
+                            <li>Architected a dual core transaction screening platform in Java 21 and Python 3.13, with a Java stream engine benchmarked at 263,157 tx/sec (10,000 events in 38 ms).</li>
+                            <li>Engineered a 60 second sliding window velocity accumulator, atomic idempotency deduplication, and an exponential backoff Dead Letter Queue on Java 21 Virtual Threads for exactly once processing.</li>
+                            <li>Built a FastAPI and asyncio multi factor risk engine scoring 204,048 events/sec at 2 us p99 (in memory benchmark), with a live web console and Pytest, Playwright, and Java test suites all passing.</li>
+                        </ul>
+                        <div class="project-tech">
+                            <span>Java 21</span>
+                            <span>Virtual Threads</span>
+                            <span>Python 3.13</span>
+                            <span>FastAPI</span>
+                            <span>asyncio</span>
+                            <span>Playwright</span>
                         </div>
                     </div>
                 </article>
